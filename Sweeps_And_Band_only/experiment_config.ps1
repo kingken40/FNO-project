@@ -33,7 +33,7 @@ $ResultsRoot = "results_$Profile"
 $LogRoot     = "logs_$Profile"
 
 # ---- Dataset settings: MUST match the team's agreed dataset ----
-$NPoints      = 256
+$NPoints      = 512
 $SolverRefine = 4
 $Cfl          = 0.8
 $FinalTime    = 1.0
