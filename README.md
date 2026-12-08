@@ -188,10 +188,9 @@ behaves differently.
 
 ## Acknowledgements
 
-Course project for **[course name, instructor, term, institution]**. Thanks to the authors of
-the original paper, and to **[teammate names and roles]**.
-[Optional, per your course's policy: code and documentation were developed with assistance
-from Claude (Anthropic); all results were generated and checked by the team.]
+Course project for **AI for Scientific Discovery, Nan Jiang, Fall 2026, The University of Texas at El Paso*. 
+Thanks to the authors of the original paper, 
+and to Kenneth Okwunwanne,  **[<- names and roles]**.​‌
 
 ## License
 
