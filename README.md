@@ -23,7 +23,7 @@ representation and show that retaining more Fourier modes does not fix it.
   low-frequency inputs degrades sharply on higher-frequency inputs. Our setup shows the same
   pattern (error above 1.0, i.e. worse than predicting zero).
 - **Our extension:** train a second FNO on data that also contains moderately high frequencies,
-  and compare both on shared low / mid / high-frequency test sets and on band-only tests that
+  and compare both on shared low/mid/high-frequency test sets and on band-only tests that
   isolate specific frequency ranges.
 - **Not covered:** DeepONet and the coefficient-smoothness shift.
 
@@ -186,11 +186,14 @@ behaves differently.
    to PDEs.* JMLR 24(89), 2023.
 5. J. Kossaifi et al. *A Library for Learning Neural Operators.* arXiv:2412.10354, 2024.
 
-## Acknowledgements
+## Acknowledgements 
 
 Course project for **AI for Scientific Discovery, Nan Jiang, Fall 2026, The University of Texas at El Paso*. 
-Thanks to the authors of the original paper, 
-and to Kenneth Okwunwanne,  **[<- names and roles]**.​‌
+Thanks to the authors of the original paper, and to 
+  - Kenneth Okwunwanne our Technical Lead
+  - **[<- names and roles]**
+  - **[<- names and roles]**
+    ​‌
 
 ## License
 
