@@ -1,0 +1,110 @@
+{
+  "args": {
+    "module": "Sweeps_And_Band_only/fno_frequency_dataset_v3.py",
+    "trainer": "Sweeps_And_Band_only/train_fno_frequency_v3_person2.py",
+    "ckpt_dir": "results_standard/final/N4000",
+    "n_samples": 40,
+    "n_points": 512,
+    "refine": 4,
+    "cfl": 0.8,
+    "T": 1.0,
+    "kc": 2,
+    "amp": 0.15,
+    "seed": 777,
+    "out": "scattering_test.json"
+  },
+  "results": {
+    "ctrl 17-24": {
+      "orig": {
+        "true_share": 0.03916539772892651,
+        "pred_share_mean": 0.02119951504252937,
+        "pred_share_sd": 0.0018836326985178554,
+        "err_mean": 0.4480384631507836,
+        "cos_mean": 0.9102859963659196
+      },
+      "const": {
+        "true_share": 8.382770203940727e-30,
+        "pred_share_mean": 0.0013780428368750832,
+        "pred_share_sd": 0.0002317563262346794,
+        "err_mean": null,
+        "cos_mean": 0.05467097299592167
+      },
+      "other": {
+        "true_share": 0.038015998828709915,
+        "pred_share_mean": 0.023075851540241794,
+        "pred_share_sd": 0.0020296799821168197,
+        "err_mean": 0.38979536860326175,
+        "cos_mean": 0.9330553883658249
+      }
+    },
+    "src 17-20": {
+      "orig": {
+        "true_share": 0.0021591396624300353,
+        "pred_share_mean": 0.0018362159501691235,
+        "pred_share_sd": 0.00010580329545793845,
+        "err_mean": 0.5957341203209539,
+        "cos_mean": 0.8085827348428346
+      },
+      "const": {
+        "true_share": 5.502689119048087e-30,
+        "pred_share_mean": 0.00040318233080952,
+        "pred_share_sd": 7.779144216801542e-05,
+        "err_mean": null,
+        "cos_mean": 0.014557468998511834
+      },
+      "other": {
+        "true_share": 0.0022363132279001247,
+        "pred_share_mean": 0.002722940512532288,
+        "pred_share_sd": 0.00043592796343827183,
+        "err_mean": 0.5382436654397913,
+        "cos_mean": 0.8752234830812263
+      }
+    },
+    "src 21-24": {
+      "orig": {
+        "true_share": 0.112729937692145,
+        "pred_share_mean": 0.061688337331685154,
+        "pred_share_sd": 0.0033297258563127394,
+        "err_mean": 0.440336418224841,
+        "cos_mean": 0.9129801899687452
+      },
+      "const": {
+        "true_share": 1.4496252422991123e-29,
+        "pred_share_mean": 0.0024316844667846426,
+        "pred_share_sd": 0.00018564329548766676,
+        "err_mean": null,
+        "cos_mean": 0.09117401494418427
+      },
+      "other": {
+        "true_share": 0.09891830898031621,
+        "pred_share_mean": 0.054999451195044936,
+        "pred_share_sd": 0.003060697235072746,
+        "err_mean": 0.4047777836562947,
+        "cos_mean": 0.9327775286317598
+      }
+    },
+    "gap 25-31": {
+      "orig": {
+        "true_share": 0.8774607888672511,
+        "pred_share_mean": 0.10325253856919674,
+        "pred_share_sd": 0.023390388972363518,
+        "err_mean": 0.9811040277352011,
+        "cos_mean": 0.22461091819473836
+      },
+      "const": {
+        "true_share": 1.0,
+        "pred_share_mean": 0.10762131769233875,
+        "pred_share_sd": 0.02320661780742905,
+        "err_mean": 0.9659438836460215,
+        "cos_mean": 0.26373016066043087
+      },
+      "other": {
+        "true_share": 0.8515419544150671,
+        "pred_share_mean": 0.09418965026854213,
+        "pred_share_sd": 0.02108703968232517,
+        "err_mean": 0.9942040963823898,
+        "cos_mean": 0.18095945435950359
+      }
+    }
+  }
+}
