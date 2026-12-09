@@ -191,7 +191,7 @@ behaves differently.
 Course project for **AI for Scientific Discovery, Nan Jiang, Fall 2026, The University of Texas at El Paso*. 
 Thanks to the authors of the original paper, and to 
   - Kenneth Okwunwanne our Technical Lead
-  - **[<- names and roles]**
+  - Dimitri Lyon
   - **[<- names and roles]**
     ​‌
 
