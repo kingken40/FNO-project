@@ -192,7 +192,7 @@ Course project for **AI for Scientific Discovery, Nan Jiang, Fall 2026, The Univ
 Thanks to the authors of the original paper, and to 
   - Kenneth Okwunwanne our Technical Lead
   - Dimitri Lyon our Team lead
-  - **[<- names and roles]**
+  - Aminah Soueidan our Analysis Lead
     ​‌
 
 ## License
